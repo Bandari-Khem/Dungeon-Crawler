@@ -6,7 +6,8 @@ set "INCLUDE=%VCDIR%\include;%KITSDIR%\Include\10.0.26100.0\ucrt;%KITSDIR%\Inclu
 set "LIB=%VCDIR%\lib\x64;%KITSDIR%\Lib\10.0.26100.0\ucrt\x64;%KITSDIR%\Lib\10.0.26100.0\um\x64"
 set "PATH=%VCDIR%\bin\Hostx64\x64;%PATH%"
 
-cd /d D:\dungeon-crawler
+:: Use the directory where this batch file lives
+cd /d "%~dp0"
 if not exist bin mkdir bin
 
 echo Compiling all in one go...
